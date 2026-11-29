@@ -9,7 +9,7 @@ Team: Kriti Sharma, Phúc Hà Nguyễn Bảo, Long Phạm Trương Hoàng, Yuvaa
 
 - **Task:** text classification, resume text → job category (24 classes).
 - **Dataset:** [Kaggle Resume Dataset](https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset)
-  (2,482 resumes; columns `ID`, `Resume_str`, `Resume_html`, `Category`). We use `Resume_str` as input
+  (2,484 resumes (2,481 unique); columns `ID`, `Resume_str`, `Resume_html`, `Category`). We use `Resume_str` as input
   and `Category` as the label.
 - **Split:** duplicates removed, stratified 80 / 10 / 10, `random_state=42`. Every model uses the same split.
 - **Label leakage:** most resumes start with their job title, which nearly gives the category away,
