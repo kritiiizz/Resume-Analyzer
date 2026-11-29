@@ -53,7 +53,10 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Put the data here (not committed to git; shared through the team Google Drive):
+Trained models, run outputs and error-analysis files are on Google Drive (too large for git):
+https://drive.google.com/drive/folders/1fVrsAL1IXZHMOuZWaPX92C8v66V8trbL
+
+Put the data here (not committed to git):
 
 ```
 data/raw/Resume.csv                 Kaggle file
